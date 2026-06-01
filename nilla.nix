@@ -25,12 +25,6 @@ nilla.create (
             nillaConfig = config;
             nillaPins = pins;
           };
-
-          modules = with config.inputs; [
-            sopsnix.result.nixosModules.sops
-            disko.result.nixosModules.disko
-            hjem.result.nixosModules.hjem
-          ];
         };
 
         nixosModules = {

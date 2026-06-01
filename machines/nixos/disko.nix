@@ -1,4 +1,8 @@
 {
+  ...
+}:
+
+{
   disko.devices.disk = {
     disko = {
       device = toString /dev/sda1;
